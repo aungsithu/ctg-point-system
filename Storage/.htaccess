@@ -1,0 +1,3 @@
+# Block all direct access to anything in Storage/
+Require all denied
+Deny from all

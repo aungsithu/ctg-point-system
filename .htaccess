@@ -1,0 +1,4 @@
+# Block direct access to all folders except Public
+RewriteEngine On
+RewriteRule ^$ Public/ [L]
+RewriteRule (.*) Public/$1 [L]

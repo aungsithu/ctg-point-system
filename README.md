@@ -121,7 +121,7 @@ Visit `http://heatpoints.local/portal` and log in with:
 | `staff`      | Staff       |
 | `demo_user`  | User        |
 
-**Default password for ALL accounts: `ChangeMe@2026`**
+**Default password for ALL accounts: `xxxxxxxxxxx`**
 
 ⚠️ **Change every password immediately after first login.** Go to `/profile` to update yours, and `/vault` to manage the others.
 
